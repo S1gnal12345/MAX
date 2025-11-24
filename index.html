@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Макс Мессенджер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>💬 Макс Мессенджер</h1>
+            <div class="user-info">
+                <span>Вы онлайн</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <!-- Сайдбар с контактами -->
+            <div class="sidebar">
+                <div class="search-bar">
+                    <input type="text" placeholder="Поиск...">
+                </div>
+                <div class="contacts">
+                    <div class="contact active">
+                        <div class="avatar">👤</div>
+                        <div class="contact-info">
+                            <h3>Алексей</h3>
+                            <p>Привет! Как дела?</p>
+                        </div>
+                    </div>
+                    <div class="contact">
+                        <div class="avatar">👩</div>
+                        <div class="contact-info">
+                            <h3>Мария</h3>
+                            <p>Жду ответа...</p>
+                        </div>
+                    </div>
+                    <div class="contact">
+                        <div class="avatar">👨</div>
+                        <div class="contact-info">
+                            <h3>Дмитрий</h3>
+                            <p>Встречаемся завтра</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Область чата -->
+            <div class="chat-area">
+                <div class="chat-header">
+                    <h2>Алексей</h2>
+                    <span>в сети</span>
+                </div>
+
+                <div class="messages">
+                    <div class="message received">
+                        <div class="message-content">
+                            Привет! Как дела?
+                        </div>
+                        <span class="time">12:30</span>
+                    </div>
+                    <div class="message sent">
+                        <div class="message-content">
+                            Отлично! Только послушал смех ребенка 😄
+                        </div>
+                        <span class="time">12:31</span>
+                    </div>
+                </div>
+
+                <div class="message-input">
+                    <input type="text" placeholder="Введите сообщение...">
+                    <button class="send-button" onclick="playSound()">
+                        🔊 Отправить
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <audio id="sound" preload="auto">
+        <source src="https://www.myinstants.com/media/sounds/smekh-rebenka-85428.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
